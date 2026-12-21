@@ -1,1053 +1,283 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Rajat Goel — Healthcare Data Scientist & AI Expert</title>
-  <meta name="description" content="Rajat Goel — Senior Data Analyst and Data Scientist specializing in healthcare AI, predictive modeling, and Generative AI. Building data-driven solutions that improve patient outcomes." />
-  <meta name="author" content="Rajat Goel" />
-
-  <!-- Open Graph -->
-  <meta property="og:title" content="Rajat Goel — Healthcare Data Scientist & AI Expert" />
-  <meta property="og:description" content="Senior Data Analyst & Data Scientist specializing in healthcare AI, predictive modeling, and Generative AI." />
-  <meta property="og:type" content="website" />
-
-  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
-  <link rel="apple-touch-icon" href="assets/favicon.svg" />
-
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=3" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rajat Goel • Healthcare Data Scientist</title>
+<meta name="description" content="Rajat Goel, healthcare data scientist in Albany, New York. Research on the readability and safety of AI-written patient information, hospital readmissions and interpretable machine learning on public CMS data.">
+<meta name="author" content="Rajat Goel">
+<meta property="og:title" content="Rajat Goel • Healthcare Data Scientist">
+<meta property="og:description" content="Research on AI-written patient information, hospital readmissions and interpretable machine learning on public CMS data.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://rajatgoel19.github.io/assets/headshot.jpg">
+<link rel="icon" href="https://rajatgoel19.github.io/assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500&family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <div class="scroll-progress" id="scrollProgress"></div>
-  <!-- Navigation -->
-  <header class="nav" id="nav">
-    <div class="container nav__inner">
-      <a href="#home" class="nav__brand">RG<span class="nav__brand-dot">.</span></a>
-      <nav class="nav__menu" id="navMenu">
-        <a href="#about" class="nav__link">About</a>
-        <a href="#skills" class="nav__link">Skills</a>
-        <a href="#experience" class="nav__link">Experience</a>
-        <a href="#research" class="nav__link">Research</a>
-        <a href="#projects" class="nav__link">Projects</a>
-        <a href="#services" class="nav__link">Services</a>
-        <a href="#gallery" class="nav__link">Gallery</a>
-        <a href="#certifications" class="nav__link">Certifications</a>
-        <a href="#recommendations" class="nav__link">Recommendations</a>
-        <a href="#contact" class="nav__link nav__link--cta">Contact</a>
-      </nav>
-      <button class="nav__toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
-        <span></span><span></span><span></span>
-      </button>
-    </div>
-  </header>
 
-  <!-- Hero -->
-  <section class="hero" id="home">
-    <div class="hero__bg" aria-hidden="true"></div>
-    <canvas class="hero__canvas" id="heroCanvas" aria-hidden="true"></canvas>
-    <div class="container hero__inner">
-      <div class="hero__grid">
-        <div class="hero__text">
-          <p class="hero__eyebrow reveal" aria-label="Healthcare Data Scientist and AI Engineer">
-            <span class="hero__rotate" data-rotate='["Healthcare Data Scientist","AI &amp; ML Engineer","PhD Candidate in AI","Predictive-Modeling Expert"]'>Healthcare Data Scientist</span><span class="hero__caret" aria-hidden="true"></span>
-          </p>
-          <h1 class="hero__title reveal">Rajat Goel</h1>
-          <p class="hero__subtitle reveal">
-            I turn complex healthcare data into AI-driven solutions that
-            <span class="hero__highlight">reduce readmissions</span>,
-            <span class="hero__highlight">automate compliance</span>, and
-            <span class="hero__highlight">improve patient outcomes</span>.
-          </p>
-          <div class="hero__badges reveal">
-            <span class="hero__badge">
-              <span class="hero__badge-dot"></span>
-              Working full-time at St. Peter&#x2019;s Health Partners
-            </span>
-            <span class="hero__badge">
-              <span class="hero__badge-dot"></span>
-              Pursuing an online PhD in Artificial Intelligence
-            </span>
-          </div>
-          <div class="hero__actions reveal">
-            <a href="#projects" class="btn btn--primary">View My Work</a>
-            <a href="assets/Rajat-Goel-Resume.pdf" class="btn btn--ghost" target="_blank" rel="noopener" download>Download Résumé</a>
-            <a href="#contact" class="btn btn--ghost">Get in Touch</a>
-          </div>
-        </div>
-        <div class="hero__visual reveal">
-          <div class="hero__photo-wrap">
-            <div class="hero__avatar">
-              <span class="hero__avatar-fallback">RG</span>
-              <img src="assets/headshot.jpg" alt="Rajat Goel" onerror="this.dataset.f?this.remove():(this.dataset.f=1,this.src=this.src.replace('.jpg','.png'))" />
-            </div>
-            <span class="hero__chip hero__chip--top">
-              <span class="hero__chip-dot"></span>Readmission model &middot; AUC 0.729
-            </span>
-            <span class="hero__chip hero__chip--bottom">
-              <span class="hero__chip-dot"></span>PhD in AI &middot; in progress
-            </span>
-          </div>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#home"><span class="dot"></span>Rajat Goel</a>
+    <nav class="links" id="links">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#research">Research</a>
+      <a href="#projects">Projects</a>
+      <a href="#service">Service</a>
+      <a href="#skills">Skills</a>
+      <a href="#recommendations">Recommendations</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div>
+      <button class="iconbtn" id="theme" aria-label="Toggle dark mode">☾</button>
+      <button class="iconbtn menu" id="menu" aria-label="Open menu">☰</button>
+    </div>
+  </div>
+</header>
+
+<main>
+<div class="wrap">
+  <div class="hero" id="home">
+    <div>
+      <div class="eyebrow">Hello, I'm</div>
+      <h1>Rajat Goel</h1>
+      <div class="typed"><span id="typed-text">Healthcare Data Scientist</span><span class="cursor"></span></div>
+      <p class="lead">Based in Albany, New York, I study how AI and data can make hospital care safer: whether patients can read and trust what AI writes for them, and which hospitals carry excess readmission risk, using public CMS data and models whose reasoning can be read.</p>
+      <div class="stats">
+        <div class="stat"><b>3</b><span>Peer-reviewed papers</span></div>
+        <div class="stat"><b>2,833</b><span>Hospitals in SafeStay</span></div>
+        <div class="stat"><b>10+</b><span>Years in data work</span></div>
+      </div>
+      <div class="btns">
+        <a class="btn primary" href="#research">View my research →</a>
+        <a class="btn ghost" href="#contact">Get in touch</a>
+      </div>
+    </div>
+    <div class="herocard">
+      <div class="code">
+        <div class="bar"><span>researcher.py</span><span><i></i><i></i><i></i></span></div>
+<pre><span class="k">class</span> <span class="f">HealthcareDataScientist</span>:
+    <span class="k">def</span> <span class="f">__init__</span>(self):
+        self.name = <span class="s">"Rajat Goel"</span>
+        self.based_in = <span class="s">"Albany, New York"</span>
+        self.focus = [
+            <span class="s">"Safety of AI-written patient text"</span>,
+            <span class="s">"Hospital readmissions & CMS policy"</span>,
+            <span class="s">"Interpretable machine learning"</span>,
+        ]
+
+    <span class="k">def</span> <span class="f">publish</span>(self, study):
+        <span class="c"># open code, open data, honest limits</span>
+        <span class="k">return</span> peer_reviewed(study)</pre>
+      </div>
+      <img class="portrait" src="https://rajatgoel19.github.io/assets/headshot.jpg" alt="Rajat Goel">
+    </div>
+  </div>
+</div>
+
+<section id="about">
+  <div class="wrap">
+    <div class="sechead reveal"><div class="num">01 · About</div><h2>Data work with a clinical purpose</h2></div>
+    <div class="about">
+      <div class="reveal">
+        <p>I'm a <strong>Data Analytics Specialist at St. Peter's Health Partners</strong> in Albany, where I support nursing quality improvement and prepare nursing-sensitive indicator data (falls with injury, pressure injuries, CAUTI, CLABSI) for the National Database of Nursing Quality Indicators. Before that I spent nearly three years at <strong>IPRO</strong> on Medicaid quality and compliance analytics.</p>
+        <p>My independent research asks practical questions about AI in health care. In 2026 I published <strong>three peer-reviewed papers</strong>, two as sole author: an audit of AI-written hospital discharge instructions (<em>International Journal for Quality in Health Care</em>), a study of chatbot medication counselling (<em>Baylor University Medical Center Proceedings</em>), and an interpretable hospital readmission model (<em>Procedia Computer Science</em>).</p>
+        <p>I hold an <strong>MS in Data Science from Clarkson University</strong> and am a doctoral student in artificial intelligence at the University of the Cumberlands. I'm a Full Member of Sigma Xi.</p>
+        <div class="strengths">
+          <div class="card"><h4>AI safety & readability</h4><p>Measuring whether AI-written patient information is readable and clinically safe, with blinded nurse review.</p></div>
+          <div class="card"><h4>Readmissions & CMS policy</h4><p>Hospital-level risk and Medicare readmission-penalty analysis from public CMS files.</p></div>
+          <div class="card"><h4>Interpretable ML</h4><p>Explainable Boosting Machines and transparent baselines that show where a model is weak.</p></div>
+          <div class="card"><h4>Open, reproducible work</h4><p>Code and data released on GitHub and Zenodo, with corrections published openly.</p></div>
         </div>
       </div>
-      <div class="hero__stats reveal">
-        <div class="stat">
-          <span class="stat__num" data-target="89" data-suffix="%">0</span>
-          <span class="stat__label">Model Accuracy</span>
-        </div>
-        <div class="stat">
-          <span class="stat__num" data-target="50" data-suffix="%">0</span>
-          <span class="stat__label">Efficiency Gains via AI</span>
-        </div>
-        <div class="stat">
-          <span class="stat__num" data-target="2" data-suffix="M+">0</span>
-          <span class="stat__label">Medicaid Claims Analyzed</span>
-        </div>
-        <div class="stat">
-          <span class="stat__num" data-target="200" data-suffix="+">0</span>
-          <span class="stat__label">Clinicians Trained</span>
+      <div class="reveal">
+        <div class="label">Professional journey</div>
+        <div class="timeline">
+          <div class="tl"><div class="when">Dec 2025 to Present</div><h4>Data Analytics Specialist</h4><p>St. Peter's Health Partners, Albany, NY. Nursing analytics and quality reporting.</p></div>
+          <div class="tl"><div class="when">Jan 2023 to Sep 2025</div><h4>Senior Data Analyst, Managed Care Analytics</h4><p>IPRO, Albany, NY. Medicaid quality and compliance analytics; ETL in Azure Data Factory and Matillion; Python, SAS and Tableau.</p></div>
+          <div class="tl"><div class="when">Jul 2022 to Dec 2022</div><h4>Data Scientist Intern</h4><p>AutoNation, White Plains, NY. SQL Server to AWS migration with Apache Airflow; Snowflake reporting; Tableau.</p></div>
+          <div class="tl"><div class="when">2021 to 2022</div><h4>MS, Data Science</h4><p>Clarkson University, Potsdam, NY.</p></div>
+          <div class="tl"><div class="when">May 2016 to Jun 2022</div><h4>Data Analyst</h4><p>Maa Ambey Traders, India. Sales analysis in SQL and Python; demand forecasting in R.</p></div>
+          <div class="tl"><div class="when">In progress</div><h4>Doctoral student, Artificial Intelligence</h4><p>University of the Cumberlands.</p></div>
         </div>
       </div>
     </div>
-    <a href="#about" class="hero__scroll" aria-label="Scroll to about">
-      <span></span>
-    </a>
-  </section>
+  </div>
+</section>
 
-  <!-- About -->
-  <section class="section" id="about">
-    <div class="container">
-      <div class="section__head reveal">
-        <span class="section__kicker">01 — About</span>
-        <h2 class="section__title">Data science with a clinical purpose</h2>
+<section id="research">
+  <div class="wrap">
+    <div class="sechead reveal"><div class="num">02 · Research</div><h2>Peer-reviewed publications</h2><p class="sub">Every paper lists its DOI. Code and data are public where the data allow.</p></div>
+    <div class="grid3">
+      <article class="card pub reveal">
+        <div class="meta">IJQHC · Oxford University Press · 2026</div>
+        <h3>Readability and clinical accuracy of AI-generated hospital discharge instructions</h3>
+        <p>An audit of three large language models on 16 standard discharge scenarios. Default output read near a college level, and two blinded registered nurses agreed on safety only at chance level.</p>
+        <div class="by">Sole author</div>
+        <a class="more" href="https://doi.org/10.1093/intqhc/mzag140" target="_blank" rel="noopener">Read the paper →</a>
+      </article>
+      <article class="card pub reveal">
+        <div class="meta">Baylor Univ. Medical Center Proceedings · 2026</div>
+        <h3>Assessing the readability of AI-generated medication counselling</h3>
+        <p>Chatbot answers on metformin, lisinopril and atorvastatin compared with established drug-information websites; asking for a sixth-grade reading level made answers easier to read.</p>
+        <div class="by">Sole author · PubMed-indexed</div>
+        <a class="more" href="https://doi.org/10.1080/08998280.2026.2703446" target="_blank" rel="noopener">Read the paper →</a>
+      </article>
+      <article class="card pub reveal">
+        <div class="meta">Procedia Computer Science · Elsevier · KES 2026</div>
+        <h3>Readmission prevention in healthcare using AI</h3>
+        <p>An interpretable Explainable Boosting Machine that flags U.S. hospitals at excess 30-day readmission risk from public CMS data, compared with six other methods. A December 2026 correction (cross-validated AUC 0.703) is released with the code and data.</p>
+        <div class="by">First author, with A. F. Mohammad, S. Vuppala, D. P. Viswanadham</div>
+        <a class="more" href="https://doi.org/10.1016/j.procs.2026.10.217" target="_blank" rel="noopener">Read the paper →</a> &nbsp;
+        <a class="more" href="https://doi.org/10.5281/zenodo.25076535" target="_blank" rel="noopener">Corrected code & data →</a>
+      </article>
+    </div>
+    <div class="label reveal" style="margin-top:40px">Manuscripts</div>
+    <ul class="list reveal">
+      <li>Peer grouping hospitals by community social vulnerability in the Medicare Hospital Readmissions Reduction Program <span>Manuscript · <a href="https://doi.org/10.5281/zenodo.21269651" target="_blank" rel="noopener">code & data</a></span></li>
+      <li>What can machine learning learn from public hospital data? Circularity, leakage and measurement error in readmission prediction <span>Under peer review</span></li>
+      <li>Readability of AI-generated versus website-based hypertension patient education materials <span>Under peer review</span></li>
+    </ul>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <div class="sechead reveal"><div class="num">03 · Projects</div><h2>Tools and open work</h2></div>
+    <div class="grid3">
+      <article class="card proj reveal">
+        <div class="live">Live</div>
+        <h3>SafeStay Hospital Check</h3>
+        <p class="sub" style="margin:0 0 14px">A free public website that compares 2,833 U.S. hospitals on 30-day readmissions using official CMS data, and states where its estimates are less reliable.</p>
+        <div><span class="tag">CMS data</span><span class="tag">Interpretable ML</span><span class="tag">Public tool</span></div>
+        <a class="more" href="https://rajatgoel19.github.io/readmission-risk-site/" target="_blank" rel="noopener">Visit site →</a>
+      </article>
+      <article class="card proj reveal">
+        <div class="live">Open source</div>
+        <h3>HRRP peer-grouping analysis</h3>
+        <p class="sub" style="margin:0 0 14px">Rebuilds Medicare's FY 2026 readmission-penalty adjustment from public files and simulates budget-neutral peer groups by community social vulnerability.</p>
+        <div><span class="tag">Health policy</span><span class="tag">Python</span><span class="tag">Zenodo</span></div>
+        <a class="more" href="https://github.com/RajatGoel19/hrrp-svi-penalty-reallocation" target="_blank" rel="noopener">View on GitHub →</a>
+      </article>
+      <article class="card proj reveal">
+        <div class="live">Open source</div>
+        <h3>Readmission prevention model</h3>
+        <p class="sub" style="margin:0 0 14px">Notebook, CMS inputs and results behind the Procedia paper, with the December 2026 corrected rerun on Zenodo.</p>
+        <div><span class="tag">EBM</span><span class="tag">XGBoost</span><span class="tag">Reproducible</span></div>
+        <a class="more" href="https://doi.org/10.5281/zenodo.25076535" target="_blank" rel="noopener">View code & data →</a>
+      </article>
+      <article class="card proj reveal">
+        <div class="past">Past venture</div>
+        <h3>ToraTax</h3>
+        <p class="sub" style="margin:0 0 14px">Co-founded an AI tax-filing platform for the Indian market, built with generative AI and retrieval. Now closed.</p>
+        <div><span class="tag grey">Generative AI</span><span class="tag grey">RAG</span></div>
+      </article>
+      <article class="card proj reveal">
+        <div class="past">Data science</div>
+        <h3>Smaller projects</h3>
+        <p class="sub" style="margin:0 0 14px">US stock-market time series, taxi-trip demand patterns, ODI cricket analytics and a Reddit command-line uploader.</p>
+        <div><span class="tag grey">Python</span><span class="tag grey">Pandas</span><span class="tag grey">Jupyter</span></div>
+        <a class="more" href="https://github.com/RajatGoel19" target="_blank" rel="noopener">See GitHub →</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="service">
+  <div class="wrap">
+    <div class="sechead reveal"><div class="num">04 · Service & recognition</div><h2>Reviewing, membership and coverage</h2></div>
+    <div class="grid2">
+      <div class="card reveal">
+        <div class="label">Peer review, 2026</div>
+        <ul class="list">
+          <li>Baylor University Medical Center Proceedings <span>3 manuscripts</span></li>
+          <li>AMIA 2027 Amplify Informatics Conference <span>3 submissions</span></li>
+          <li>American Journal of Managed Care <span>1 manuscript</span></li>
+          <li>Applied Clinical Informatics <span>1 manuscript</span></li>
+          <li>Manning Publications <span>Book proposal</span></li>
+        </ul>
       </div>
-      <div class="about__grid">
-        <div class="about__lead reveal">
-          <p>
-            I'm a <strong>Healthcare Data Scientist</strong> with <strong>10+ years of experience</strong>
-            turning complex clinical and administrative data into insights that drive quality
-            improvement, regulatory compliance, and operational efficiency across acute-care and
-            Medicaid settings. I currently work full-time at
-            <strong>St. Peter's Health Partners</strong>, leading nursing analytics and building ML
-            models that optimize care delivery while keeping fairness and transparency at the
-            center of clinical decisions.
-          </p>
-          <p>
-            My work spans <strong>readmission risk stratification</strong>, Medicaid compliance
-            automation with Microsoft Copilot agents, and large-scale clinical analytics in
-            Python, SQL, Azure, Snowflake, and Tableau — with a track record of
-            <strong>50% efficiency gains</strong> through AI automation and <strong>89% accuracy</strong>
-            in predictive healthcare models, always under 100% HIPAA adherence. I'm also the
-            co-founder of <strong>ToraTax</strong>, an AI-powered tax platform serving 3,000+
-            monthly visitors at 95% accuracy.
-          </p>
-          <p>
-            I'm currently <strong>pursuing an online PhD in Artificial Intelligence</strong>, building on
-            my <strong>Master's in Data Science from Clarkson University</strong> (4.0 GPA). Alongside
-            my research, I contribute to the field as a peer reviewer for the
-            <em>Baylor University Medical Center Proceedings</em> and a technical reviewer
-            for Manning Publications.
-          </p>
-        </div>
-        <aside class="about__card reveal">
-          <h3 class="about__card-title">At a glance</h3>
-          <ul class="about__list">
-            <li><span>Role</span><strong>Sr. Data Analyst / Data Scientist</strong></li>
-            <li><span>Focus</span><strong>Healthcare AI & Predictive Modeling</strong></li>
-            <li><span>Doctorate</span><strong>PhD in Artificial Intelligence — Online · In Progress</strong></li>
-            <li><span>Education</span><strong>MS, Data Science — Clarkson · 4.0 GPA</strong></li>
-            <li><span>Location</span><strong>Albany, New York</strong></li>
-            <li><span>Domains</span><strong>EHR/EMR · CMS · HIPAA · GenAI</strong></li>
-            <li><span>Membership</span><strong>HIMSS Member</strong></li>
-          </ul>
-        </aside>
+      <div class="card reveal">
+        <div class="label">Memberships & coverage</div>
+        <ul class="list">
+          <li>Sigma Xi, The Scientific Research Honor Society <span>Full Member</span></li>
+          <li>IEEE <span>Member</span></li>
+          <li>HIMSS <span>Member</span></li>
+          <li>Pharmacy Daily (Australia), on the medication study <span>Nov 2026</span></li>
+          <li>Patient Safety Learning (UK), on the medication study <span>Dec 2026</span></li>
+          <li>Mangalorean.com (India), on the medication study <span>Dec 2026</span></li>
+        </ul>
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- Skills -->
-  <section class="section section--alt" id="skills">
-    <div class="container">
-      <div class="section__head reveal">
-        <span class="section__kicker">02 — Skills</span>
-        <h2 class="section__title">A full-stack data toolkit</h2>
-      </div>
-      <div class="skills__grid">
-        <div class="skill-card reveal">
-          <h3 class="skill-card__title">Languages & Analytics</h3>
-          <div class="pills">
-            <span class="pill">Python</span>
-            <span class="pill">Pandas</span>
-            <span class="pill">NumPy</span>
-            <span class="pill">R</span>
-            <span class="pill">SQL</span>
-            <span class="pill">SAS</span>
-          </div>
-        </div>
-        <div class="skill-card reveal">
-          <h3 class="skill-card__title">Machine Learning & AI</h3>
-          <div class="pills">
-            <span class="pill">Predictive Modeling</span>
-            <span class="pill">XGBoost</span>
-            <span class="pill">EBM</span>
-            <span class="pill">Logistic Regression</span>
-            <span class="pill">NLP</span>
-            <span class="pill">Generative AI</span>
-            <span class="pill">RAG</span>
-            <span class="pill">Microsoft Copilot</span>
-          </div>
-        </div>
-        <div class="skill-card reveal">
-          <h3 class="skill-card__title">AI Coding & Developer Tools</h3>
-          <div class="pills">
-            <span class="pill">Claude</span>
-            <span class="pill">Claude Code</span>
-            <span class="pill">Cursor</span>
-            <span class="pill">GitHub Copilot</span>
-            <span class="pill">ChatGPT</span>
-            <span class="pill">Gemini</span>
-          </div>
-        </div>
-        <div class="skill-card reveal">
-          <h3 class="skill-card__title">Data Engineering & BI</h3>
-          <div class="pills">
-            <span class="pill">Tableau</span>
-            <span class="pill">Power BI</span>
-            <span class="pill">Azure Data Factory</span>
-            <span class="pill">Matillion</span>
-            <span class="pill">ETL Pipelines</span>
-            <span class="pill">REDCap</span>
-          </div>
-        </div>
-        <div class="skill-card reveal">
-          <h3 class="skill-card__title">Cloud & Data Platforms</h3>
-          <div class="pills">
-            <span class="pill">Azure</span>
-            <span class="pill">AWS S3</span>
-            <span class="pill">AWS Redshift</span>
-            <span class="pill">Snowflake</span>
-            <span class="pill">Apache Airflow</span>
-          </div>
-        </div>
-        <div class="skill-card reveal">
-          <h3 class="skill-card__title">Healthcare Domain</h3>
-          <div class="pills">
-            <span class="pill">EHR / EMR (Epic, Cerner)</span>
-            <span class="pill">HL7</span>
-            <span class="pill">CMS Regulations</span>
-            <span class="pill">HIPAA</span>
-            <span class="pill">Medicaid Analytics</span>
-          </div>
-        </div>
-        <div class="skill-card reveal">
-          <h3 class="skill-card__title">Collaboration</h3>
-          <div class="pills">
-            <span class="pill">Stakeholder Communication</span>
-            <span class="pill">Project Management</span>
-            <span class="pill">Clinical Training</span>
-            <span class="pill">Requirements Analysis</span>
-          </div>
-        </div>
-      </div>
+<section id="skills">
+  <div class="wrap">
+    <div class="sechead reveal"><div class="num">05 · Skills</div><h2>The tools I use</h2></div>
+    <div class="skills">
+      <div class="card reveal"><h4>Analysis & modelling</h4><ul>
+        <li>Languages <span>Python, R, SQL, SAS</span></li>
+        <li>Machine learning <span>EBM, XGBoost, logistic regression</span></li>
+        <li>Statistics <span>Hypothesis testing, time series</span></li>
+        <li>Text <span>Readability metrics, LLM evaluation</span></li></ul></div>
+      <div class="card reveal"><h4>Data & cloud</h4><ul>
+        <li>Pipelines <span>Azure Data Factory, Matillion, Airflow</span></li>
+        <li>Platforms <span>Snowflake, AWS, Azure</span></li>
+        <li>BI <span>Tableau, Power BI, Excel</span></li>
+        <li>Generative AI <span>RAG, Microsoft Copilot agents</span></li></ul></div>
+      <div class="card reveal"><h4>Healthcare domain</h4><ul>
+        <li>Quality data <span>NDNQI, CMS Care Compare</span></li>
+        <li>Policy <span>HRRP, Medicaid quality reviews</span></li>
+        <li>Privacy <span>HIPAA</span></li>
+        <li>Reporting <span>Nursing-sensitive indicators</span></li></ul></div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- Experience -->
-  <section class="section" id="experience">
-    <div class="container">
-      <div class="section__head reveal">
-        <span class="section__kicker">03 — Experience</span>
-        <h2 class="section__title">Where I've made an impact</h2>
-      </div>
-      <div class="timeline">
-        <div class="timeline__item reveal">
-          <div class="timeline__marker"></div>
-          <div class="timeline__content">
-            <div class="timeline__meta">
-              <span class="timeline__date">Oct 2025 — Present</span>
-              <span class="timeline__place">Albany, NY · Hybrid</span>
-            </div>
-            <h3 class="timeline__role">AI Data Analyst / Scientist</h3>
-            <p class="timeline__org">St. Peter's Health Partners · Full-time</p>
-            <ul class="timeline__points">
-              <li>Built predictive ML models on <strong>50,000+ nursing records</strong> to flag high-risk readmission patients, enabling targeted interventions that cut <strong>30-day readmissions by 8%</strong> across 3 hospital units.</li>
-              <li>Engineered a fairness-assessment framework that detects demographic disparities in clinical risk scores, correcting algorithmic bias that had over-flagged certain patient populations.</li>
-              <li>Developed a real-time nursing-quality dashboard tracking falls, infections, and adverse events, helping charge nurses cut patient incidents by <strong>12%</strong>.</li>
-              <li>Partnered with nursing leadership to operationalize predictive insights into clinical protocols, training <strong>200+ nurses</strong> and reducing escalation response time by 25%.</li>
-            </ul>
-          </div>
-        </div>
-
-        <div class="timeline__item reveal">
-          <div class="timeline__marker"></div>
-          <div class="timeline__content">
-            <div class="timeline__meta">
-              <span class="timeline__date">Jan 2024 — Sep 2025</span>
-              <span class="timeline__place">Albany, NY · Hybrid</span>
-            </div>
-            <h3 class="timeline__role">Data Scientist / Analyst · Technical Product Manager — Gen AI &amp; Workflow Automation</h3>
-            <p class="timeline__org">IPRO (Island Peer Review Organization) · Full-time</p>
-            <ul class="timeline__points">
-              <li>Selected among the organization's <strong>top modelers</strong> for its AI, Generative AI, and Machine Learning group.</li>
-              <li>Spearheaded a <strong>Gen AI Copilot</strong> that automates Medicaid compliance audits, reducing manual effort by <strong>50%</strong> under 100% HIPAA adherence.</li>
-              <li>Developed ML models on <strong>2M+ Ohio Medicaid claims</strong>, reaching <strong>89% accuracy</strong> in predicting 30-day readmissions.</li>
-              <li>Engineered 6+ ETL pipelines (Matillion, Azure Data Factory) that improved report-processing efficiency by 30%.</li>
-            </ul>
-          </div>
-        </div>
-
-        <div class="timeline__item reveal">
-          <div class="timeline__marker"></div>
-          <div class="timeline__content">
-            <div class="timeline__meta">
-              <span class="timeline__date">Jan 2023 — Dec 2023</span>
-              <span class="timeline__place">Albany, NY · Hybrid</span>
-            </div>
-            <h3 class="timeline__role">Data Scientist / Analyst</h3>
-            <p class="timeline__org">IPRO (Island Peer Review Organization)</p>
-            <ul class="timeline__points">
-              <li>Built the end-to-end <strong>ATR process for OLTL</strong> in SAS and Python, standardizing reporting for a <strong>50% efficiency gain</strong>.</li>
-              <li>Designed and implemented 6 ETL processes in Matillion, boosting throughput by 30%.</li>
-              <li>Created 6 Tableau dashboards across departments, improving data visibility and accessibility.</li>
-            </ul>
-          </div>
-        </div>
-
-        <div class="timeline__item reveal">
-          <div class="timeline__marker"></div>
-          <div class="timeline__content">
-            <div class="timeline__meta">
-              <span class="timeline__date">Jul 2022 — Dec 2022</span>
-              <span class="timeline__place">Remote</span>
-            </div>
-            <h3 class="timeline__role">Data Analyst Intern</h3>
-            <p class="timeline__org">OpenAI</p>
-            <ul class="timeline__points">
-              <li>Migrated MS SQL data to AWS and Snowflake, orchestrating reliable pipelines with Apache Airflow to enhance reporting efficiency.</li>
-              <li>Developed and validated ELT processes to ensure seamless, accurate data migration.</li>
-              <li>Created Tableau dashboards for both internal stakeholders and clients.</li>
-            </ul>
-          </div>
-        </div>
-
-        <div class="timeline__item reveal">
-          <div class="timeline__marker"></div>
-          <div class="timeline__content">
-            <div class="timeline__meta">
-              <span class="timeline__date">Nov 2021 — Jul 2022</span>
-              <span class="timeline__place">Potsdam, NY · Internship</span>
-            </div>
-            <h3 class="timeline__role">Research Assistant</h3>
-            <p class="timeline__org">Clarkson University — Graduate School</p>
-            <ul class="timeline__points">
-              <li>Built a custom CNN for facial emotion detection in Python, achieving over 50% accuracy.</li>
-              <li>Ran statistical analysis in R on COVID-19 factors, surfacing significant demographic and environmental correlations.</li>
-              <li>Collaborated with faculty and peers to strengthen research methodology and outcomes.</li>
-            </ul>
-          </div>
-        </div>
-
-        <div class="timeline__item reveal">
-          <div class="timeline__marker"></div>
-          <div class="timeline__content">
-            <div class="timeline__meta">
-              <span class="timeline__date">Mar 2018 — Jun 2021</span>
-              <span class="timeline__place">India · Hybrid</span>
-            </div>
-            <h3 class="timeline__role">Business Analyst</h3>
-            <p class="timeline__org">Maa Ambey Traders · Full-time</p>
-            <ul class="timeline__points">
-              <li>Scraped, analyzed, and visualized large volumes of historical food-grain data in SQL and Python, generating reports that lifted revenue by <strong>15%</strong>.</li>
-              <li>Forecasted wheat and pulse demand with correlation and hypothesis testing in R on time-series data, improving stock planning and purchasing decisions.</li>
-              <li>Built Excel pivot-table analyses that helped the sales team drive <strong>~20% annual revenue growth</strong>.</li>
-            </ul>
-          </div>
-        </div>
-      </div>
+<section id="recommendations">
+  <div class="wrap">
+    <div class="sechead reveal"><div class="num">06 · Recommendations</div><h2>What colleagues say</h2></div>
+    <div class="quotes">
+      <div class="card quote reveal"><p>“Rajat was selected as one of the top modelers across our organization to join our AI, Generative AI, and Machine Learning group — a testament to his technical skill and innovative mindset.”</p><div class="who"><b>Jaya Bhargava, PhD, CPHQ</b>IPRO</div></div>
+      <div class="card quote reveal"><p>“Raj consistently goes out of his way to deliver excellent products. He took the lead on a streamlined Tableau report that consolidated multiple reports while modernizing the user experience, and built AI bots to assist with QA.”</p><div class="who"><b>Stephan Brown</b>Assistant Director, IPRO Managed Care Analytics</div></div>
+      <div class="card quote reveal"><p>“I would rank Mr. Goel well above the median of his graduate cohort — impressive given that most classmates entered with a more extensive math and CS background.”</p><div class="who"><b>Boris Jukic</b>Professor and Director, Data Analytics Programs, Clarkson University</div></div>
+      <div class="card quote reveal"><p>“He’s very hard working and is always trying to improve on his skills every day. He has the passion and the drive to continue learning, he demonstrates strong attention to detail.”</p><div class="who"><b>Joe Tronco, MBA, MS-ADS</b>Senior Data Analyst, IPRO</div></div>
+      <div class="card quote reveal"><p>“Raj stands out among other students because of the high level at which he demonstrates a strong desire to learn and his persistence to perform at the highest level possible.”</p><div class="who"><b>Tyler Conlon</b>Course Instructor, Clarkson University</div></div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- Research & Publications -->
-  <section class="section section--alt" id="research">
-    <div class="container">
-      <div class="section__head reveal">
-        <span class="section__kicker">04 — Research & Publications</span>
-        <h2 class="section__title">Contributing to the field</h2>
-      </div>
-      <div class="research__carousel reveal" id="researchCarousel" aria-label="Research and publications, auto-scrolling. Hover to pause.">
-        <div class="research__track" id="researchTrack">
-          <article class="research-card research-card--feature">
-            <span class="research-card__tag">Peer-Reviewed Publication</span>
-            <h3 class="research-card__title">Readmission Prevention in Healthcare using AI</h3>
-            <p class="research-card__venue">KES 2026 · Presented September 2026; forthcoming in Elsevier Procedia Computer Science</p>
-            <p class="research-card__desc">
-              An Explainable Boosting Machine (EBM) approach to facility-level CMS readmission
-              risk stratification — reaching an <strong>AUC-ROC of 0.729</strong> while keeping
-              predictive models transparent and actionable for clinical decision-makers.
-            </p>
-            <p class="research-card__authors">
-              Rajat Goel, Atif Farid Mohammad, Srikar Vuppala, Divya Praneetha Viswanadham
-              <span>· University of the Cumberlands</span>
-            </p>
-            <a class="research-card__cta" href="https://rajatgoel19.github.io/readmission-risk-site/" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:8px;margin-top:16px;padding:11px 20px;background:#17a2b8;color:#fff;font-weight:700;border-radius:9px;text-decoration:none;font-size:.95rem">Try the live patient tool →</a>
-          </article>
-          <article class="research-card research-card--feature">
-            <span class="research-card__tag">Peer-Reviewed Publication</span>
-            <h3 class="research-card__title">Readability and Clinical Accuracy of AI-Generated Hospital Discharge Instructions</h3>
-            <p class="research-card__venue">International Journal for Quality in Health Care, Oxford University Press. Published 15 September 2026</p>
-            <p class="research-card__desc">
-              An audit of three large language models generating hospital discharge instructions, assessed on two things that matter more than fluency: whether a patient can read the text, and whether it is clinically correct.
-            </p>
-            <p class="research-card__authors">
-              Rajat Goel, sole author <span>DOI 10.1093/intqhc/mzag140</span>
-            </p>
-            <a class="research-card__cta" href="https://doi.org/10.1093/intqhc/mzag140" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:8px;margin-top:16px;padding:11px 20px;background:#17a2b8;color:#fff;font-weight:700;border-radius:9px;text-decoration:none;font-size:.95rem">Read the paper</a>
-          </article>
-          <article class="research-card research-card--feature">
-            <span class="research-card__tag">Peer-Reviewed Publication</span>
-            <h3 class="research-card__title">Assessing the Readability of AI-Generated Medication Counselling</h3>
-            <p class="research-card__venue">Baylor University Medical Center Proceedings. Published 2026, PubMed-indexed</p>
-            <p class="research-card__desc">
-              A cross-sectional evaluation of AI-generated medication counselling for high-utilisation Medicaid drug classes against authoritative drug-information sources. Prompting for a sixth-grade reading level significantly improves readability.
-            </p>
-            <p class="research-card__authors">
-              Rajat Goel, sole author <span>PMID 42454787</span>
-            </p>
-            <a class="research-card__cta" href="https://pubmed.ncbi.nlm.nih.gov/42454787/" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:8px;margin-top:16px;padding:11px 20px;background:#17a2b8;color:#fff;font-weight:700;border-radius:9px;text-decoration:none;font-size:.95rem">Read the paper</a>
-          </article>
-          <article class="research-card research-card--feature">
-            <span class="research-card__tag">Under Peer Review</span>
-            <h3 class="research-card__title">Stratifying Hospital Readmission Penalties by Community Social Vulnerability</h3>
-            <p class="research-card__venue">American Journal of Managed Care. Under peer review</p>
-            <p class="research-card__desc">
-              Reproduces the CMS FY2026 HRRP penalty formula from public data (mean absolute error 0.00016, r = 0.99) and simulates re-defining the peer groups by community social vulnerability, holding total penalty dollars fixed. Penalty status changes for 12.7% of 2,832 hospitals, moving roughly 14.1 million dollars away from hospitals serving the most vulnerable communities.
-            </p>
-            <p class="research-card__authors">
-              Rajat Goel, Jess Schwartz, Aashis Luitel, Joseph Tronco <span>Lead and corresponding author</span>
-            </p>
-            <a class="research-card__cta" href="https://doi.org/10.5281/zenodo.21269651" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:8px;margin-top:16px;padding:11px 20px;background:#17a2b8;color:#fff;font-weight:700;border-radius:9px;text-decoration:none;font-size:.95rem">Read the paper</a>
-          </article>
-          <article class="research-card research-card--feature">
-            <span class="research-card__tag">Under Peer Review</span>
-            <h3 class="research-card__title">Readability of AI-Generated Versus Website-Based Hypertension Patient Education</h3>
-            <p class="research-card__venue">Applied Clinical Informatics. Under peer review</p>
-            <p class="research-card__desc">
-              A cross-sectional comparison of AI-generated versus authoritative-website hypertension education across 16 standardised questions for low-literacy Medicaid audiences.
-            </p>
-            <p class="research-card__authors">
-              Rajat Goel, sole author
-            </p>
-          </article>
-
-          <article class="research-card">
-            <span class="research-card__tag">Peer Reviewer</span>
-            <h3 class="research-card__title">AI in Oncology Clinical Trials</h3>
-            <p class="research-card__venue">Baylor University Medical Center Proceedings</p>
-            <p class="research-card__desc">
-              Invited manuscript review (May 2026): <em>AI-informed optimization of regulatory
-              workflows in oncology clinical trials — insights from ClinicalTrials.gov data</em>.
-            </p>
-          </article>
-
-          <article class="research-card">
-            <span class="research-card__tag">Peer Reviewer</span>
-            <h3 class="research-card__title">LLMs for Diabetic-Retinopathy Education</h3>
-            <p class="research-card__venue">Baylor University Medical Center Proceedings</p>
-            <p class="research-card__desc">
-              Invited manuscript review (May 2026): <em>Assessing the readability, quality, and
-              completeness of patient-facing diabetic retinopathy resources — a comparison of the
-              latest AI large language models and popular health websites</em>.
-            </p>
-          </article>
-
-          <article class="research-card">
-            <span class="research-card__tag">Peer Reviewer</span>
-            <h3 class="research-card__title">AI Chatbots in Dermatology</h3>
-            <p class="research-card__venue">Baylor University Medical Center Proceedings</p>
-            <p class="research-card__desc">
-              Invited manuscript review (May 2026): <em>Evaluating the quality of artificial
-              intelligence responses to psoriasis-related clinical and patient questions — ChatGPT,
-              Gemini, and Microsoft Copilot</em>.
-            </p>
-          </article>
-
-          <article class="research-card">
-            <span class="research-card__tag">Technical Reviewer</span>
-            <h3 class="research-card__title">Post-Training LLMs in Action</h3>
-            <p class="research-card__venue">Manning Publications</p>
-            <p class="research-card__desc">
-              Invited to review the proposal and table of contents for this forthcoming
-              Manning title on adapting foundation language models — covering supervised
-              fine-tuning, preference alignment, model merging, and reinforcement learning.
-            </p>
-          </article>
-        </div>
-      </div>
-      <p class="projects__hint reveal">Hover any card to pause · 9 contributions →</p>
+<section id="gallery">
+  <div class="wrap">
+    <div class="sechead reveal"><div class="num">07 · Moments</div><h2>Milestones</h2></div>
+    <div class="gallery">
+      <figure class="reveal"><img src="https://rajatgoel19.github.io/assets/grad.jpg" alt="Master's commencement, Clarkson University" loading="lazy"><figcaption>Master's commencement, Clarkson University</figcaption></figure>
+      <figure class="reveal"><img src="https://rajatgoel19.github.io/assets/gtc.jpg" alt="NVIDIA GTC, San Jose" loading="lazy"><figcaption>NVIDIA GTC, San Jose</figcaption></figure>
+      <figure class="reveal"><img src="https://rajatgoel19.github.io/assets/sf.jpg" alt="Golden Gate, San Francisco" loading="lazy"><figcaption>Golden Gate, San Francisco</figcaption></figure>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- Projects -->
-  <section class="section" id="projects">
-    <div class="container">
-      <div class="section__head reveal">
-        <span class="section__kicker">05 — Projects</span>
-        <h2 class="section__title">Selected work</h2>
-      </div>
-      <div class="projects__carousel reveal" id="projectsCarousel" aria-label="Selected projects, auto-scrolling. Hover to pause.">
-        <div class="projects__track" id="projectsTrack">
-          <article class="project-card">
-            <div class="project-card__top">
-              <h3 class="project-card__title">ToraTax — AI Tax Platform</h3>
-              <span class="project-card__badge">Co-Founder</span>
-            </div>
-            <span class="project-card__pick">★ Recommended</span>
-            <p class="project-card__desc">
-              An AI-powered tax filing and calculation platform for the Indian market.
-              Built with Generative AI, RAG, and agentic workflows — serving 3,000+ monthly visitors.
-            </p>
-            <div class="pills pills--sm">
-              <span class="pill">Generative AI</span>
-              <span class="pill">RAG</span>
-              <span class="pill">React</span>
-              <span class="pill">Firebase</span>
-            </div>
-            <a href="https://www.toratax.com" target="_blank" rel="noopener" class="project-card__link">
-              Visit toratax.com →
-            </a>
-          </article>
-
-          <article class="project-card">
-            <div class="project-card__top">
-              <h3 class="project-card__title">Readmission Prevention in Healthcare</h3>
-              <span class="project-card__badge">Research</span>
-            </div>
-            <span class="project-card__pick">★ Recommended</span>
-            <p class="project-card__desc">
-              Predictive modeling on CMS datasets comparing Logistic Regression, Random Forest,
-              Gradient Boosting, SVM, XGBoost, EBM, and stacked ensembles for hospital
-              readmission risk.
-            </p>
-            <div class="pills pills--sm">
-              <span class="pill">Python</span>
-              <span class="pill">XGBoost</span>
-              <span class="pill">EBM</span>
-              <span class="pill">CMS Data</span>
-            </div>
-            <a href="https://github.com/RajatGoel19/Readmission-Prevention-in-Healthcare-using-AI" target="_blank" rel="noopener" class="project-card__link">
-              View on GitHub →
-            </a>
-          </article>
-
-          <article class="project-card">
-            <div class="project-card__top">
-              <h3 class="project-card__title">Medicaid Compliance AI Agents</h3>
-              <span class="project-card__badge">Enterprise</span>
-            </div>
-            <span class="project-card__pick">★ Recommended</span>
-            <p class="project-card__desc">
-              Microsoft Copilot AI agents that automate Medicaid compliance QA — reducing
-              manpower by 50% while maintaining 100% HIPAA compliance across care-team workflows.
-            </p>
-            <div class="pills pills--sm">
-              <span class="pill">Microsoft Copilot</span>
-              <span class="pill">Generative AI</span>
-              <span class="pill">HIPAA</span>
-              <span class="pill">Automation</span>
-            </div>
-          </article>
-
-          <article class="project-card">
-            <div class="project-card__top">
-              <h3 class="project-card__title">US Stock Market Analysis</h3>
-              <span class="project-card__badge">Data Science</span>
-            </div>
-            <p class="project-card__desc">
-              Time-series exploration of US stock-market data in Python — surfacing trends,
-              volatility, and moving-average signals across major tickers.
-            </p>
-            <div class="pills pills--sm">
-              <span class="pill">Python</span>
-              <span class="pill">Pandas</span>
-              <span class="pill">Time-Series</span>
-              <span class="pill">Matplotlib</span>
-            </div>
-            <a href="https://github.com/RajatGoel19/us-stock-market-analysis" target="_blank" rel="noopener" class="project-card__link">
-              View on GitHub →
-            </a>
-          </article>
-
-          <article class="project-card">
-            <div class="project-card__top">
-              <h3 class="project-card__title">Taxi Trip Data Analysis</h3>
-              <span class="project-card__badge">Data Science</span>
-            </div>
-            <p class="project-card__desc">
-              Exploratory analysis of large-scale taxi-trip data across a series of Jupyter
-              notebooks — surfacing demand patterns, fare trends, and trip geography.
-            </p>
-            <div class="pills pills--sm">
-              <span class="pill">Python</span>
-              <span class="pill">Pandas</span>
-              <span class="pill">EDA</span>
-              <span class="pill">Jupyter</span>
-            </div>
-            <a href="https://github.com/RajatGoel19/taxi-data-analysis" target="_blank" rel="noopener" class="project-card__link">
-              View on GitHub →
-            </a>
-          </article>
-
-          <article class="project-card">
-            <div class="project-card__top">
-              <h3 class="project-card__title">ODI Cricket Analytics</h3>
-              <span class="project-card__badge">Data Science</span>
-            </div>
-            <p class="project-card__desc">
-              Analysis of ODI international cricket data to identify top run-scorers and
-              performance trends, built in a Python and Jupyter workflow.
-            </p>
-            <div class="pills pills--sm">
-              <span class="pill">Python</span>
-              <span class="pill">Pandas</span>
-              <span class="pill">Jupyter</span>
-              <span class="pill">Data Viz</span>
-            </div>
-            <a href="https://github.com/RajatGoel19/odi-cricket-analysis" target="_blank" rel="noopener" class="project-card__link">
-              View on GitHub →
-            </a>
-          </article>
-
-          <article class="project-card">
-            <div class="project-card__top">
-              <h3 class="project-card__title">Reddit Terminal Uploader</h3>
-              <span class="project-card__badge">Open Source</span>
-            </div>
-            <p class="project-card__desc">
-              A command-line tool to upload photos and videos to Reddit straight from the
-              terminal, built with Python and the PRAW API wrapper.
-            </p>
-            <div class="pills pills--sm">
-              <span class="pill">Python</span>
-              <span class="pill">PRAW</span>
-              <span class="pill">CLI</span>
-              <span class="pill">Reddit API</span>
-            </div>
-            <a href="https://github.com/RajatGoel19/reddit-terminal-uploader" target="_blank" rel="noopener" class="project-card__link">
-              View on GitHub →
-            </a>
-          </article>
-        </div>
-      </div>
-      <p class="projects__hint reveal">Hover any card to pause · scroll down for more →</p>
+<section id="contact" class="contact">
+  <div class="wrap reveal">
+    <div class="eyebrow" style="justify-content:center">Contact</div>
+    <h2>Let's talk about safer health data and AI</h2>
+    <p class="sub" style="margin:0 auto">I'm glad to hear from researchers, clinicians and teams working on readmissions, patient communication or interpretable models.</p>
+    <div class="btns">
+      <a class="btn primary" href="mailto:rajatgoel19@gmail.com">rajatgoel19@gmail.com</a>
+      <a class="btn ghost" href="https://rajatgoel19.github.io/assets/Rajat-Goel-CV.pdf" target="_blank" rel="noopener">Download CV</a>
+      <a class="btn ghost" href="https://orcid.org/0009-0003-8332-3584" target="_blank" rel="noopener">ORCID</a>
+      <a class="btn ghost" href="https://github.com/RajatGoel19" target="_blank" rel="noopener">GitHub</a>
+      <a class="btn ghost" href="https://www.linkedin.com/in/rajatgoel-data-scientist-analyst/" target="_blank" rel="noopener">LinkedIn</a>
     </div>
-  </section>
+  </div>
+</section>
+</main>
 
-  <!-- Services -->
-  <section class="section section--alt" id="services">
-    <div class="container">
-      <div class="section__head reveal">
-        <span class="section__kicker">06 — Services</span>
-        <h2 class="section__title">How I can help</h2>
-      </div>
-      <div class="services__grid">
-        <article class="service-card reveal">
-          <div class="service-card__icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline></svg>
-          </div>
-          <h3 class="service-card__title">Healthcare AI &amp; Predictive Modeling</h3>
-          <p class="service-card__desc">
-            Risk-stratification and predictive models for clinical outcomes &mdash; readmission
-            prevention, patient-incident reduction, and quality-measure analytics built on EHR and CMS data.
-          </p>
-          <div class="pills pills--sm">
-            <span class="pill">Predictive Modeling</span>
-            <span class="pill">Risk Stratification</span>
-            <span class="pill">Clinical Analytics</span>
-          </div>
-        </article>
-
-        <article class="service-card reveal">
-          <div class="service-card__icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"></rect><rect x="9" y="9" width="6" height="6"></rect><line x1="9" y1="1" x2="9" y2="4"></line><line x1="15" y1="1" x2="15" y2="4"></line><line x1="9" y1="20" x2="9" y2="23"></line><line x1="15" y1="20" x2="15" y2="23"></line><line x1="20" y1="9" x2="23" y2="9"></line><line x1="20" y1="14" x2="23" y2="14"></line><line x1="1" y1="9" x2="4" y2="9"></line><line x1="1" y1="14" x2="4" y2="14"></line></svg>
-          </div>
-          <h3 class="service-card__title">Generative AI &amp; Agentic Systems</h3>
-          <p class="service-card__desc">
-            Production GenAI builds &mdash; RAG pipelines, LLM copilots and chatbots, document
-            intelligence, and autonomous agents that automate knowledge-heavy workflows.
-          </p>
-          <div class="pills pills--sm">
-            <span class="pill">RAG</span>
-            <span class="pill">LLM Copilots</span>
-            <span class="pill">AI Agents</span>
-            <span class="pill">Document Intelligence</span>
-          </div>
-        </article>
-
-        <article class="service-card reveal">
-          <div class="service-card__icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="20" x2="18" y2="10"></line><line x1="12" y1="20" x2="12" y2="4"></line><line x1="6" y1="20" x2="6" y2="14"></line></svg>
-          </div>
-          <h3 class="service-card__title">Data Analytics &amp; BI</h3>
-          <p class="service-card__desc">
-            End-to-end analytics &mdash; ETL pipelines, data modeling, and executive dashboards in
-            Tableau and Power BI that turn raw healthcare data into decisions.
-          </p>
-          <div class="pills pills--sm">
-            <span class="pill">Dashboards</span>
-            <span class="pill">ETL Pipelines</span>
-            <span class="pill">Tableau</span>
-            <span class="pill">Power BI</span>
-          </div>
-        </article>
-
-        <article class="service-card reveal">
-          <div class="service-card__icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
-          </div>
-          <h3 class="service-card__title">AI Advisory &amp; Technical Review</h3>
-          <p class="service-card__desc">
-            AI strategy and roadmap consulting for healthcare and data teams, plus manuscript
-            and book technical review for journals and publishers.
-          </p>
-          <div class="pills pills--sm">
-            <span class="pill">AI Strategy</span>
-            <span class="pill">Peer Review</span>
-            <span class="pill">Technical Editing</span>
-          </div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- Gallery -->
-  <section class="section" id="gallery">
-    <div class="container">
-      <div class="section__head reveal">
-        <span class="section__kicker">07 — Gallery</span>
-        <h2 class="section__title">Milestones &amp; moments</h2>
-      </div>
-      <div class="gallery">
-        <figure class="gallery__item reveal">
-          <img src="assets/grad.jpg" alt="Master&#x2019;s commencement" onerror="this.dataset.f?this.remove():(this.dataset.f=1,this.src=this.src.replace('.jpg','.png'))" />
-          <figcaption class="gallery__cap">Master&#x2019;s Commencement &mdash; Clarkson University</figcaption>
-        </figure>
-        <figure class="gallery__item reveal">
-          <img src="assets/gtc.jpg" alt="NVIDIA GTC, San Jose" onerror="this.dataset.f?this.remove():(this.dataset.f=1,this.src=this.src.replace('.jpg','.png'))" />
-          <figcaption class="gallery__cap">NVIDIA GTC &mdash; San Jose</figcaption>
-        </figure>
-        <figure class="gallery__item reveal">
-          <img src="assets/sf.jpg" alt="Golden Gate, San Francisco" onerror="this.dataset.f?this.remove():(this.dataset.f=1,this.src=this.src.replace('.jpg','.png'))" />
-          <figcaption class="gallery__cap">Golden Gate &mdash; San Francisco</figcaption>
-        </figure>
-      </div>
-    </div>
-  </section>
-
-  <!-- Certifications -->
-  <section class="section section--alt" id="certifications">
-    <div class="container">
-      <div class="section__head reveal">
-        <span class="section__kicker">08 — Certifications</span>
-        <h2 class="section__title">Licenses &amp; certifications</h2>
-      </div>
-      <div class="cert-filter reveal" id="certFilter">
-        <button class="cert-filter__btn is-active" data-filter="all">All</button>
-        <button class="cert-filter__btn" data-filter="ai">AI &amp; GenAI</button>
-        <button class="cert-filter__btn" data-filter="data">Data &amp; BI</button>
-        <button class="cert-filter__btn" data-filter="pro">Professional</button>
-        <button class="cert-filter__btn" data-filter="wellness">Wellness &amp; Safety</button>
-      </div>
-      <div class="cert-grid" id="certGrid">
-        <article class="cert-card reveal" data-cat="ai">
-          <div class="cert-card__head">
-            <span class="cert-card__logo">DL</span>
-            <span class="cert-card__date">Aug 2024</span>
-          </div>
-          <h3 class="cert-card__title">Generative AI with Large Language Models</h3>
-          <p class="cert-card__issuer">DeepLearning.AI &amp; Amazon Web Services</p>
-          <p class="cert-card__id">Credential ID X9FE24I6R6XX</p>
-        </article>
-
-        <article class="cert-card reveal" data-cat="ai">
-          <div class="cert-card__head">
-            <span class="cert-card__logo">G</span>
-            <span class="cert-card__date">Mar 2024</span>
-          </div>
-          <h3 class="cert-card__title">Introduction to Generative AI</h3>
-          <p class="cert-card__issuer">Google</p>
-          <p class="cert-card__id">Credential ID 8319090</p>
-        </article>
-
-        <article class="cert-card reveal" data-cat="ai">
-          <div class="cert-card__head">
-            <span class="cert-card__logo">U</span>
-            <span class="cert-card__date">Oct 2021</span>
-          </div>
-          <h3 class="cert-card__title">Python for Data Science &amp; Machine Learning Bootcamp</h3>
-          <p class="cert-card__issuer">Udemy</p>
-        </article>
-
-        <article class="cert-card reveal" data-cat="data">
-          <div class="cert-card__head">
-            <span class="cert-card__logo">in</span>
-            <span class="cert-card__date">Dec 2022</span>
-          </div>
-          <h3 class="cert-card__title">Tableau for Data Scientists</h3>
-          <p class="cert-card__issuer">LinkedIn</p>
-        </article>
-
-        <article class="cert-card reveal" data-cat="data">
-          <div class="cert-card__head">
-            <span class="cert-card__logo">in</span>
-            <span class="cert-card__date">Nov 2022</span>
-          </div>
-          <h3 class="cert-card__title">SAS 9.4 Cert Prep: Part 01 &mdash; SAS Programming Essentials</h3>
-          <p class="cert-card__issuer">LinkedIn</p>
-        </article>
-
-        <article class="cert-card reveal" data-cat="data">
-          <div class="cert-card__head">
-            <span class="cert-card__logo">in</span>
-            <span class="cert-card__date">Nov 2022</span>
-          </div>
-          <h3 class="cert-card__title">Learning Data Visualization</h3>
-          <p class="cert-card__issuer">LinkedIn</p>
-        </article>
-
-        <article class="cert-card reveal" data-cat="data">
-          <div class="cert-card__head">
-            <span class="cert-card__logo">in</span>
-            <span class="cert-card__date">Oct 2022</span>
-          </div>
-          <h3 class="cert-card__title">Data Storytelling Basics</h3>
-          <p class="cert-card__issuer">LinkedIn</p>
-        </article>
-
-        <article class="cert-card reveal" data-cat="data">
-          <div class="cert-card__head">
-            <span class="cert-card__logo">SF</span>
-            <span class="cert-card__date">Aug 2022</span>
-          </div>
-          <h3 class="cert-card__title">Hands On Essentials &mdash; Data Warehouse</h3>
-          <p class="cert-card__issuer">Snowflake</p>
-        </article>
-
-        <article class="cert-card reveal" data-cat="data">
-          <div class="cert-card__head">
-            <span class="cert-card__logo">U</span>
-            <span class="cert-card__date">Dec 2021</span>
-          </div>
-          <h3 class="cert-card__title">Microsoft Excel &mdash; Data Analysis with Pivot Tables</h3>
-          <p class="cert-card__issuer">Udemy</p>
-        </article>
-
-        <article class="cert-card reveal" data-cat="data">
-          <div class="cert-card__head">
-            <span class="cert-card__logo">U</span>
-            <span class="cert-card__date">Nov 2021</span>
-          </div>
-          <h3 class="cert-card__title">R Shiny Flex Dashboard &mdash; Interactive Data Visualization</h3>
-          <p class="cert-card__issuer">Udemy</p>
-        </article>
-
-        <article class="cert-card reveal" data-cat="pro">
-          <div class="cert-card__head">
-            <span class="cert-card__logo">in</span>
-            <span class="cert-card__date">Oct 2022</span>
-          </div>
-          <h3 class="cert-card__title">The Non-Technical Skills of Effective Data Scientists</h3>
-          <p class="cert-card__issuer">LinkedIn</p>
-        </article>
-
-        <article class="cert-card reveal" data-cat="pro">
-          <div class="cert-card__head">
-            <span class="cert-card__logo">in</span>
-            <span class="cert-card__date">Oct 2022</span>
-          </div>
-          <h3 class="cert-card__title">Prepare for Your Data Science Interview</h3>
-          <p class="cert-card__issuer">LinkedIn</p>
-        </article>
-
-        <article class="cert-card reveal" data-cat="wellness">
-          <div class="cert-card__head">
-            <span class="cert-card__logo">ACE</span>
-            <span class="cert-card__date">Jul 2019</span>
-          </div>
-          <h3 class="cert-card__title">Nutritionist</h3>
-          <p class="cert-card__issuer">American Council on Exercise (ACE)</p>
-        </article>
-
-        <article class="cert-card reveal" data-cat="wellness">
-          <div class="cert-card__head">
-            <span class="cert-card__logo">ACE</span>
-            <span class="cert-card__date">Jul 2018</span>
-          </div>
-          <h3 class="cert-card__title">Master Personal Trainer Certification</h3>
-          <p class="cert-card__issuer">American Council on Exercise (ACE)</p>
-        </article>
-
-        <article class="cert-card reveal" data-cat="wellness">
-          <div class="cert-card__head">
-            <span class="cert-card__logo">RC</span>
-            <span class="cert-card__date">Jan 2018</span>
-          </div>
-          <h3 class="cert-card__title">CPR &amp; AED</h3>
-          <p class="cert-card__issuer">Intl. Federation of Red Cross &amp; Red Crescent (IFRC)</p>
-        </article>
-      </div>
-      <div class="cert-cta reveal">
-        <a href="https://www.linkedin.com/in/rajatgoel-data-scientist-analyst/" target="_blank" rel="noopener" class="btn btn--ghost-dark">View all credentials on LinkedIn →</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- Recommendations -->
-  <section class="section" id="recommendations">
-    <div class="container">
-      <div class="section__head reveal">
-        <span class="section__kicker">09 — Recommendations</span>
-        <h2 class="section__title">What colleagues say</h2>
-      </div>
-      <div class="testi-grid">
-        <article class="testi-card reveal">
-          <span class="testi-card__quote" aria-hidden="true">&#x201C;</span>
-          <p class="testi-card__text">
-            I&#x2019;ve had the opportunity to work with Rajat at Clarkson as graduate classmates
-            and as coworkers at IPRO. He&#x2019;s very hard working and is always trying to improve
-            on his skills every day. He has the passion and the drive to continue learning, he
-            demonstrates strong attention to detail, and he&#x2019;s very diligent with his studies
-            and projects. Lastly, Rajat has a great balance of autonomy and collaboration.
-          </p>
-          <div class="testi-card__person">
-            <span class="testi-card__avatar" aria-hidden="true">JT</span>
-            <span class="testi-card__meta">
-              <span class="testi-card__name">Joe Tronco, MBA, MS-ADS</span>
-              <span class="testi-card__role">Senior Data Analyst, IPRO</span>
-              <span class="testi-card__rel">Managed Rajat directly · Feb 2023</span>
-            </span>
-          </div>
-        </article>
-
-        <article class="testi-card reveal">
-          <span class="testi-card__quote" aria-hidden="true">&#x201C;</span>
-          <p class="testi-card__text">
-            Raj is brilliant with SQL and has an awesome work ethic. I should also say that he
-            takes his fitness seriously &mdash; he doesn&#x2019;t joke with his gym time.
-          </p>
-          <div class="testi-card__person">
-            <span class="testi-card__avatar" aria-hidden="true">FO</span>
-            <span class="testi-card__meta">
-              <span class="testi-card__name">Faith Oyedemi</span>
-              <span class="testi-card__role">AI &amp; Quantum Systems</span>
-              <span class="testi-card__rel">Worked with Rajat · Mar 2022</span>
-            </span>
-          </div>
-        </article>
-
-        <article class="testi-card reveal">
-          <span class="testi-card__quote" aria-hidden="true">&#x201C;</span>
-          <p class="testi-card__text">
-            Rajat was selected as one of the top modelers across our organization to join our
-            AI, Generative AI, and Machine Learning group &mdash; a testament to his technical
-            skill and innovative mindset.
-          </p>
-          <div class="testi-card__person">
-            <span class="testi-card__avatar" aria-hidden="true">JB</span>
-            <span class="testi-card__meta">
-              <span class="testi-card__name">Jaya Bhargava, PhD, CPHQ</span>
-              <span class="testi-card__role">Senior Colleague, IPRO</span>
-              <span class="testi-card__rel">Worked with Rajat 2+ years</span>
-            </span>
-          </div>
-        </article>
-
-        <article class="testi-card reveal">
-          <span class="testi-card__quote" aria-hidden="true">&#x201C;</span>
-          <p class="testi-card__text">
-            Raj stands out among other students because of the high level at which he
-            demonstrates a strong desire to learn and his persistence to perform at the
-            highest level possible.
-          </p>
-          <div class="testi-card__person">
-            <span class="testi-card__avatar" aria-hidden="true">TC</span>
-            <span class="testi-card__meta">
-              <span class="testi-card__name">Tyler Conlon</span>
-              <span class="testi-card__role">Course Instructor, Clarkson University</span>
-              <span class="testi-card__rel">Taught Rajat · 2022</span>
-            </span>
-          </div>
-        </article>
-
-        <article class="testi-card reveal">
-          <span class="testi-card__quote" aria-hidden="true">&#x201C;</span>
-          <p class="testi-card__text">
-            I would rank Mr. Goel well above the median of his graduate cohort &mdash;
-            impressive given that most classmates entered with a more extensive math and
-            CS background.
-          </p>
-          <div class="testi-card__person">
-            <span class="testi-card__avatar" aria-hidden="true">BJ</span>
-            <span class="testi-card__meta">
-              <span class="testi-card__name">Boris Jukic</span>
-              <span class="testi-card__role">Professor &amp; Director, Data Analytics Programs · Clarkson University</span>
-              <span class="testi-card__rel">Academic advisor · 2021</span>
-            </span>
-          </div>
-        </article>
-
-        <article class="testi-card reveal">
-          <span class="testi-card__quote" aria-hidden="true">&#x201C;</span>
-          <p class="testi-card__text">
-            Raj consistently goes out of his way to deliver excellent products. He took the
-            lead on a streamlined Tableau report that consolidated multiple reports while
-            modernizing the user experience, and built AI bots to assist with QA.
-          </p>
-          <div class="testi-card__person">
-            <span class="testi-card__avatar" aria-hidden="true">SB</span>
-            <span class="testi-card__meta">
-              <span class="testi-card__name">Stephan Brown</span>
-              <span class="testi-card__role">Assistant Director, IPRO</span>
-              <span class="testi-card__rel">Managed Care Analytics · 2025</span>
-            </span>
-          </div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- Contact -->
-  <section class="section section--contact" id="contact">
-    <div class="container">
-      <div class="contact__inner reveal">
-        <span class="section__kicker section__kicker--center">10 — Contact</span>
-        <h2 class="contact__title">Let's build something impactful</h2>
-        <p class="contact__lead">
-          I'm always open to conversations about healthcare AI, data science collaborations,
-          and research. Reach out — I'd love to hear from you.
-        </p>
-        <div class="contact__actions">
-          <a href="mailto:rajatgoel19@gmail.com" class="btn btn--primary">rajatgoel19@gmail.com</a>
-          <a href="tel:+13152611639" class="btn btn--ghost">315-261-1639</a>
-        </div>
-        <div class="contact__socials">
-          <a href="https://www.linkedin.com/in/rajatgoel-data-scientist-analyst/" target="_blank" rel="noopener" class="contact__social">LinkedIn</a>
-          <a href="https://github.com/RajatGoel19" target="_blank" rel="noopener" class="contact__social">GitHub</a>
-          <a href="https://www.toratax.com" target="_blank" rel="noopener" class="contact__social">ToraTax</a>
-          <a href="assets/Rajat-Goel-Resume.pdf" target="_blank" rel="noopener" class="contact__social" download>Résumé</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <footer class="footer">
-    <div class="container footer__inner">
-      <span>© <span id="year"></span> Rajat Goel</span>
-      <span class="footer__note">Healthcare Data Scientist · AI Engineer</span>
-    </div>
-  </footer>
-
-  <script src="script.js?v=2"></script>
+<footer><div class="wrap"><span>© <span id="year">2026</span> Rajat Goel</span><span>Albany, New York</span></div></footer>
+<script src="script.js"></script>
 </body>
 </html>
