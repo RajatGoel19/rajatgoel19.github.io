@@ -1,5 +1,5 @@
 User-agent: *
 Allow: /
 
-Sitemap: http://rajatgoel.me/sitemap.xml
-Sitemap: http://rajatgoel.me/readmission-risk-site/sitemap.xml
+Sitemap: https://rajatgoel.me/sitemap.xml
+Sitemap: https://rajatgoel.me/readmission-risk-site/sitemap.xml
