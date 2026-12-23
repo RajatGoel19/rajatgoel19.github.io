@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Readmission Prevention in Healthcare using AI | Rajat Goel</title>
+<meta name="description" content="Plain-language summary of a 2026 paper using public CMS data and an interpretable model to flag hospitals at risk of excess readmissions. Code and data.">
+<meta name="author" content="Rajat Goel">
+<meta name="keywords" content="hospital readmissions, Hospital Readmissions Reduction Program, HRRP, CMS public data, Explainable Boosting Machine, interpretable machine learning, hospital quality, 30-day readmission">
+<link rel="canonical" href="https://rajatgoel.me/papers/readmission-prevention-healthcare-ai.html">
+<meta property="og:title" content="Readmission Prevention in Healthcare using AI">
+<meta property="og:description" content="Plain-language summary of a 2026 paper using public CMS data and an interpretable model to flag hospitals at risk of excess readmissions. Code and data.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://rajatgoel.me/papers/readmission-prevention-healthcare-ai.html">
+<meta property="og:image" content="https://rajatgoel.me/assets/headshot.jpg">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500&family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../styles.css">
+<style>
+.paper{max-width:780px;margin:0 auto;padding:56px 0 30px}
+.crumb{font-size:13.5px;color:var(--muted);margin-bottom:22px}
+.crumb a{color:var(--accent);text-decoration:none}
+.paper .meta{font-size:13px;color:var(--accent);font-weight:600;text-transform:uppercase;letter-spacing:.06em}
+.paper h1{font-size:clamp(30px,4.4vw,44px);line-height:1.15;margin:12px 0 14px}
+.paper .by{color:var(--muted);font-size:15px;margin-bottom:24px}
+.paper h2{font-size:26px;margin:38px 0 10px}
+.paper p{margin-bottom:14px}
+.paper p a,.cite a{color:var(--accent)}
+.note{font-size:14px;color:var(--muted);border-left:3px solid var(--accent);padding:2px 0 2px 14px;margin:26px 0 0}
+.cite{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:18px 20px;font-size:15px}
+.cite button{margin-top:12px;border:1px solid var(--ink);background:transparent;color:var(--ink);border-radius:8px;padding:8px 14px;font-weight:600;font-size:13.5px;cursor:pointer}
+.others{list-style:none;margin-top:6px}
+.others li{padding:12px 0;border-bottom:1px solid var(--line)}
+.others a{color:var(--ink);text-decoration:none;font-weight:600}
+.others a:hover{color:var(--accent)}
+@media(max-width:860px){.links{display:none}.links.open{display:flex;position:absolute;top:66px;left:0;right:0;flex-direction:column;background:var(--bg);border-bottom:1px solid var(--line);padding:8px 28px}.menu{display:inline-block}}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"ScholarlyArticle","@id":"https://rajatgoel.me/papers/readmission-prevention-healthcare-ai.html#article","headline":"Readmission Prevention in Healthcare using AI","name":"Readmission Prevention in Healthcare using AI","description":"Plain-language summary of a 2026 paper using public CMS data and an interpretable model to flag hospitals at risk of excess readmissions. Code and data.","datePublished":"2026-11-02","inLanguage":"en","author":[{"@type":"Person","@id":"https://rajatgoel.me/#rajat-goel","name":"Rajat Goel","url":"https://rajatgoel.me/","sameAs":["https://orcid.org/0009-0003-8332-3584"]},{"@type":"Person","name":"Atif Farid Mohammad"},{"@type":"Person","name":"Srikar Vuppala"},{"@type":"Person","name":"Divya Praneetha Viswanadham"}],"isPartOf":{"@type":"Periodical","name":"Procedia Computer Science"},"publisher":{"@type":"Organization","name":"Elsevier"},"identifier":{"@type":"PropertyValue","propertyID":"DOI","value":"10.1016/j.procs.2026.10.217"},"sameAs":["https://doi.org/10.1016/j.procs.2026.10.217","https://doi.org/10.5281/zenodo.25076535"],"keywords":"hospital readmissions, Hospital Readmissions Reduction Program, HRRP, CMS public data, Explainable Boosting Machine, interpretable machine learning, hospital quality, 30-day readmission","isAccessibleForFree":true,"mainEntityOfPage":{"@type":"WebPage","@id":"https://rajatgoel.me/papers/readmission-prevention-healthcare-ai.html"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Rajat Goel","item":"https://rajatgoel.me/"},{"@type":"ListItem","position":2,"name":"Research","item":"https://rajatgoel.me/#research"},{"@type":"ListItem","position":3,"name":"Readmission prevention using AI","item":"https://rajatgoel.me/papers/readmission-prevention-healthcare-ai.html"}]}]}</script>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="../"><span class="dot"></span>Rajat Goel</a>
+    <nav class="links" id="links">
+      <a href="../">Home</a>
+      <a href="../#about">About</a>
+      <a href="../#research" class="active">Research</a>
+      <a href="../#projects">Projects</a>
+      <a href="../#service">Service</a>
+      <a href="../#contact">Contact</a>
+    </nav>
+    <div>
+      <button class="iconbtn" id="theme" aria-label="Toggle dark mode">&#9790;</button>
+      <button class="iconbtn menu" id="menu" aria-label="Open menu">&#9776;</button>
+    </div>
+  </div>
+</header>
+<main>
+<div class="wrap">
+<article class="paper">
+  <div class="crumb"><a href="../#research">Research</a> / Paper summary</div>
+  <div class="meta">Procedia Computer Science · Elsevier · KES 2026</div>
+  <h1>Readmission Prevention in Healthcare using AI</h1>
+  <div class="by">Rajat Goel, Atif Farid Mohammad, Srikar Vuppala and Divya Praneetha Viswanadham, University of the Cumberlands. Published 2 November 2026; volume 292, pages 6448 to 6457. Open access.</div>
+  <div class="btns"><a class="btn primary" href="https://doi.org/10.1016/j.procs.2026.10.217" target="_blank" rel="noopener">Read the paper (open access)</a><a class="btn ghost" href="https://doi.org/10.5281/zenodo.25076535" target="_blank" rel="noopener">Corrected code and data</a><a class="btn ghost" href="https://rajatgoel.me/readmission-risk-site/" target="_blank" rel="noopener">SafeStay Hospital Check</a></div>
+  <h2>The question</h2><p>Medicare lowers payments to hospitals with more 30-day readmissions than expected, under the Hospital Readmissions Reduction Program. Hospitals and policymakers still lack a simple way to see where the excess is concentrated.</p><p>We asked whether public data from the Centers for Medicare & Medicaid Services (CMS) can identify the hospitals at higher risk of excess readmissions, using a model whose reasoning can be read.</p><h2>What we did</h2><p>We worked at the level of the hospital, not the patient. Using public CMS files only, we trained an Explainable Boosting Machine, a model that shows how each input moves the prediction. The inputs were hospital characteristics such as type, ownership, overall star rating and patient-experience scores. We compared the model with six other methods.</p><p>Variables calculated from the readmission measure itself were kept out of the inputs, so the model could not learn the answer from the outcome.</p><h2>What we found</h2><p>Public administrative data can separate higher-risk from lower-risk hospitals to a moderate degree, with no patient records. The CMS star rating was the strongest signal, and the model did clearly worse without it.</p><p>The paper treats this as a first step. It shows where risk is concentrated; it does not plan care for individual patients.</p><h2>Correction, December 2026</h2><p>In December 2026 an audit found two data errors in the original run. Facility IDs lost their leading zeros at a join, which dropped 600 hospitals, and 158 hospitals with no numeric readmission ratio were labeled low risk. We reran the analysis and released version 1.1 of the code, data and results on Zenodo: <a href="https://doi.org/10.5281/zenodo.25076535">doi:10.5281/zenodo.25076535</a>. We have asked the publisher to correct the article. Please use the figures in the Zenodo record.</p><h2>Where this led</h2><p><a href="https://rajatgoel.me/readmission-risk-site/">SafeStay Hospital Check</a> is a free public tool that compares 30-day readmission results for 2,833 U.S. hospitals. The approach behind it was published in this paper; the live site runs a newer model.</p><p>The paper was presented at KES 2026, the 30th International Conference on Knowledge-Based and Intelligent Information &amp; Engineering Systems, held online in September 2026.</p>
+  <h2>How to cite</h2>
+  <div class="cite"><span id="cite-text">Goel R, Mohammad AF, Vuppala S, Viswanadham DP. Readmission Prevention in Healthcare using AI. Procedia Computer Science. 2026;292:6448-6457. doi:10.1016/j.procs.2026.10.217</span><br><button id="copy" type="button">Copy citation</button></div>
+  <h2>Other papers</h2>
+  <ul class="others"><li><a href="ai-discharge-instructions-readability-accuracy.html">Readability and clinical accuracy of AI-generated hospital discharge instructions: an audit of three large language models</a></li><li><a href="ai-medication-counseling-readability.html">Assessing the readability of AI-generated medication counseling for common Medicaid drug classes: metformin, lisinopril, and atorvastatin</a></li></ul>
+  <p class="note">This page is a plain-language summary written by the author. For exact methods and figures, use the published article and the records linked above.</p>
+</article>
+</div>
+</main>
+<footer><div class="wrap"><span>&copy; <span id="year">2026</span> Rajat Goel</span><span>Albany, New York</span></div></footer>
+<script>
+(function(){var r=document.documentElement,b=document.getElementById('theme'),s=null;try{s=localStorage.getItem('theme')}catch(e){}
+if(s){r.setAttribute('data-theme',s)}else if(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches){r.setAttribute('data-theme','dark')}
+function i(){b.textContent=r.getAttribute('data-theme')==='dark'?'\u2600':'\u263E'}i();
+b.addEventListener('click',function(){var t=r.getAttribute('data-theme')==='dark'?'light':'dark';r.setAttribute('data-theme',t);try{localStorage.setItem('theme',t)}catch(e){}i()});
+document.getElementById('menu').addEventListener('click',function(){document.getElementById('links').classList.toggle('open')});
+var c=document.getElementById('copy');if(c){c.addEventListener('click',function(){var t=document.getElementById('cite-text').textContent;function ok(){c.textContent='Copied';setTimeout(function(){c.textContent='Copy citation'},1600)}
+if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(ok,function(){})}else{var a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();try{document.execCommand('copy');ok()}catch(e){}document.body.removeChild(a)}})}
+document.getElementById('year').textContent=new Date().getFullYear();})();
+</script>
+</body>
+</html>
